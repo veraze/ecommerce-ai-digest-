@@ -1,18 +1,13 @@
 {
-  "generatedAt": "2026-12-12T08:09:19.079Z",
+  "generatedAt": "2026-12-13T08:00:45.448Z",
   "lookbackHours": 336,
-  "podcasts": [
-    {
-      "source": "podcast",
-      "name": "The Ecom Academy",
-      "title": "Finished VS Future: Creative tool stack",
-      "guid": "vHQLeyW7Etk",
-      "url": "https://www.youtube.com/watch?v=vHQLeyW7Etk",
-      "publishedAt": "2026-12-10T23:48:40+00:00",
-      "transcript": "Canva. >> Finished. AI tools are getting so good at creating images right now that Canva is finished. >> Clawed design. >> And future. This thing is unbelievable. You just put in one prompt and it designs anything from your Shopify store through to images, through to emails. It is the future. >> CapCut. >> Finished. CapCut is completely over. Now with AI editing tools, all you need to do is upload a video and AI will edit it for you. >> Hixfield. >> Absolutely the future. Hixfield allows you to connect into every different AI model that there is, and it can help you create images, it can help you create videos. >> Fiverr. >> Finished. If your job is creating digital assets, then AI is going to take your job. >> AI video editor. >> Future. This video here was edited with AI. If you want more tips like this, make sure you're following this account."
-    }
-  ],
+  "podcasts": [],
   "stats": {
-    "podcastEpisodes": 1
-  }
+    "podcastEpisodes": 0
+  },
+  "errors": [
+    "Podcast: Feed fetch failed for The Ecom Academy: HTTP 503",
+    "Podcast: Feed fetch failed for Davie Fogarty: HTTP 503",
+    "Podcast: Feed fetch failed for Daan Jonkman — AI for Shopify: HTTP 503"
+  ]
 }
