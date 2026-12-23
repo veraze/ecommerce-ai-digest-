@@ -1,18 +1,13 @@
 {
-  "generatedAt": "2026-12-22T08:06:43.923Z",
+  "generatedAt": "2026-12-23T08:28:59.911Z",
   "lookbackHours": 336,
-  "podcasts": [
-    {
-      "source": "podcast",
-      "name": "The Ecom Academy",
-      "title": "5 connectors to run your Shopify",
-      "guid": "D8H35maIPfQ",
-      "url": "https://www.youtube.com/watch?v=D8H35maIPfQ",
-      "publishedAt": "2026-12-21T22:25:44+00:00",
-      "transcript": "Everyone's telling you to use Claude to run your Shopify store, but what they don't tell you is that in order to run it properly, you need to use the right connectors. So here are the five connectors that you need to use in your Claude account to run your Shopify store like an absolute beast. The first one is obviously Shopify. We can connect Claude directly into our Shopify store using an MCP connector. From there, we can look at sales results, we can manage products, we can upload products, we can edit product descriptions, we can write blog posts, we can edit themes. We can basically manage our entire Shopify store directly from a Claude chat. The second one is Microsoft Clarity. This is a tool that monitors how people use your website. It tracks where they click, it tracks the pages they go to, it tracks how they scroll. And then inside of Claude, you can ask it how people are interacting with your page to help you increase your conversion rates. The third one is the Meta Ads connector. Now, this is a custom connector that you won't find inside of the Claude library. So you need to head to the Meta Ads website and grab the MCP connector to install it yourself. This allows you to monitor and manage your ads directly inside of Claude. Klaviyo, this is an email marketing platform that plugs directly into Claude. It allows you to design emails, create emails, send them to your lists, send them to segments, create flows, everything that you need to do to do great email marketing directly inside of Claude. The fifth one is Gmail. And if you're using Gmail for your customer service, this is where it really is powerful. If a customer sends a support request into your inbox and you check it inside of Claude, it can also access your Shopify store and your tracking numbers and it can send it directly to a customer without you even interacting with it. Now, if you want an entire list of the connectors that I use, comment connectors down below and I'm going to send you my list."
-    }
-  ],
+  "podcasts": [],
   "stats": {
-    "podcastEpisodes": 1
-  }
+    "podcastEpisodes": 0
+  },
+  "errors": [
+    "Podcast: Error fetching The Ecom Academy: fetch failed",
+    "Podcast: Error fetching Davie Fogarty: fetch failed",
+    "Podcast: Error fetching Daan Jonkman — AI for Shopify: fetch failed"
+  ]
 }
